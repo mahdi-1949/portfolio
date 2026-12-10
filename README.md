@@ -3,7 +3,6 @@
 A modern, responsive portfolio built to present my website design and front-end work as a focused client-facing experience.
 
 [![Live Demo](https://img.shields.io/badge/Live%20Portfolio-Open%20Website-b9ff66?style=for-the-badge)](https://mahdi-1949.github.io/portfolio/)
-[![GitHub Profile](https://img.shields.io/badge/GitHub-Mahdi%20Tavakoli-181717?style=for-the-badge&logo=github)](https://github.com/mahdi-1949)
 
 ## Portfolio Direction
 
@@ -15,7 +14,7 @@ The 2026 redesign moves away from the original developer-style multi-page portfo
 - Live project previews and direct demo links
 - Responsive, conversion-aware layouts
 - Clear service and process sections
-- A focused project inquiry call to action
+- A focused presentation of selected projects
 
 ## Featured Work
 
@@ -60,4 +59,4 @@ The portfolio version that existed before the 2026 redesign is preserved in the 
 
 ### Available for freelance website projects
 
-Explore the live portfolio and selected work, or visit my [GitHub profile](https://github.com/mahdi-1949).
+Explore the live portfolio and selected work.
