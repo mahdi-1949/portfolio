@@ -7,14 +7,13 @@ A responsive personal portfolio website by **Mahdi Tavakoli**, created to presen
 
 ## Project Overview
 
-This project is an earlier portfolio implementation built around a multi-page static website. It includes dedicated sections for work, about information, and contact details, with styling authored in SCSS and compiled to CSS.
+This project is an earlier portfolio implementation built around a multi-page static website. It includes dedicated sections for work and about information, with styling authored in SCSS and compiled to CSS.
 
 ## Pages
 
 - Home
 - Work
 - About
-- Contact
 
 ## Tech Stack
 
@@ -41,4 +40,4 @@ This repository represents an earlier stage of my front-end work and is kept pub
 
 ### Available for freelance web projects
 
-I work on modern websites, landing pages, responsive interfaces, and front-end experiences. Visit my [GitHub profile](https://github.com/mahdi-1949) to explore more work.
+I work on modern websites, landing pages, responsive interfaces, and front-end experiences.
